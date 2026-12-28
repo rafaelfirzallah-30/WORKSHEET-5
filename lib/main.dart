@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 import 'core/student_identity.dart';
-import 'stages/tahap_02_media_query.dart';
+import 'stages/tahap_03_layout_builder.dart';
 
 void main() {
   runApp(const MyApp());
@@ -18,7 +18,7 @@ class MyApp extends StatelessWidget {
         colorSchemeSeed: const Color(0xFF1565C0),
         useMaterial3: true,
       ),
-      home: const Tahap02MediaQueryPage(),
+      home: const Tahap03LayoutBuilderPage(),
     );
   }
 }
