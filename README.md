@@ -1,17 +1,30 @@
-# course_explorer
+# Worksheet 5 — Responsive Layout, Navigation & User Interaction
 
-A new Flutter project.
+- **Nama:** Moch Rafael Firzallah
+- **NIM:** 2415051083
+- **Program Studi:** Pendidikan Teknik Informatika (Semester 4)
+- **Repository:** https://github.com/rafaelfirzallah-30/WORKSHEET-5
 
-## Getting Started
+## Deskripsi
+Repository ini berisi seluruh tahapan praktikum **Pertemuan 5** (Tahap 0–17) yang di-commit dan di-push secara bertahap satu per satu ke GitHub, diakhiri dengan mini project **Responsive Course Explorer**.
 
-This project is a starting point for a Flutter application.
+## Struktur Project
+- `lib/core/student_identity.dart` — konstanta identitas mahasiswa (`studentName`, `studentId`, `studentProgram`, `studentSemester`).
+- `lib/data/course_data.dart` — data course lanjutan dari Worksheet 4 (`assets/data/student_data.json`).
+- `lib/stages/tahap_01_*.dart` s.d. `tahap_16_*.dart` — arsip implementasi setiap tahap praktikum.
+- `lib/widgets/` — reusable widgets (`StudentIdentityBanner`, `CourseCard`).
+- `lib/pages/` — `ResponsiveShell`, `HomePage`, `CoursesPage`, `CourseDetailPage`, `ProfilePage`.
+- `screenshots/` — bukti screenshot kode/terminal dan aplikasi untuk setiap tahap (Tahap 0–17).
+- `WORKSHEET_5_LAPORAN.md` — laporan lengkap catatan, jawaban debugging, checklist akhir, refleksi, dan bukti screenshot.
 
-A few resources to get you started if this is your first Flutter project:
+## Menjalankan Aplikasi
+```bash
+flutter pub get
+flutter run -d chrome
+```
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Pengujian
+```bash
+flutter analyze
+flutter test
+```
