@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 import 'core/student_identity.dart';
-import 'stages/tahap_05_grid_view.dart';
+import 'stages/tahap_06_scrollable.dart';
 
 void main() {
   runApp(const MyApp());
@@ -18,7 +18,7 @@ class MyApp extends StatelessWidget {
         colorSchemeSeed: const Color(0xFF1565C0),
         useMaterial3: true,
       ),
-      home: const Tahap05GridViewPage(),
+      home: const Tahap06ScrollablePage(),
     );
   }
 }
