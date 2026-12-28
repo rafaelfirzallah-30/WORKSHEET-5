@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 import 'core/student_identity.dart';
-import 'stages/tahap_11_adaptive_navigation.dart';
+import 'stages/tahap_12_interaction.dart';
 
 void main() {
   runApp(const MyApp());
@@ -18,7 +18,7 @@ class MyApp extends StatelessWidget {
         colorSchemeSeed: const Color(0xFF1565C0),
         useMaterial3: true,
       ),
-      home: const Tahap11AdaptiveNavPage(),
+      home: const Tahap12InteractionPage(),
     );
   }
 }
