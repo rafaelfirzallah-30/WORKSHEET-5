@@ -1,24 +1,24 @@
 import 'package:flutter/material.dart';
 import 'core/student_identity.dart';
-import 'stages/tahap_14_feedback.dart';
+import 'pages/responsive_shell.dart';
 
 void main() {
-  runApp(const MyApp());
+  runApp(const CourseExplorerApp());
 }
 
-class MyApp extends StatelessWidget {
-  const MyApp({super.key});
+class CourseExplorerApp extends StatelessWidget {
+  const CourseExplorerApp({super.key});
 
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
       debugShowCheckedModeBanner: false,
-      title: 'Worksheet 5 - $studentId',
+      title: 'Course Explorer - $studentId',
       theme: ThemeData(
         colorSchemeSeed: const Color(0xFF1565C0),
         useMaterial3: true,
       ),
-      home: const Tahap14FeedbackPage(),
+      home: const ResponsiveShell(),
     );
   }
 }
